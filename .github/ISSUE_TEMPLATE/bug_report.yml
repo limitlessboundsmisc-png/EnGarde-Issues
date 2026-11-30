@@ -1,0 +1,54 @@
+name: Bug Report
+description: Report a bug, crash, or mod compatibility issue in EnGarde!
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting an issue with **EnGarde!** Please fill out the details below so we can investigate.
+  - type: dropdown
+    id: loader
+    attributes:
+      label: Loader
+      description: Which Minecraft 1.20.1 mod loader are you using?
+      options:
+        - Forge 1.20.1
+        - Fabric 1.20.1
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: EnGarde! Version
+      description: Exact version of EnGarde! installed (e.g., 1.0.0)
+      placeholder: "e.g., 1.0.0"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened & Steps to reproduce
+      description: Describe what went wrong, what you expected to happen, and the exact steps to reproduce it.
+      placeholder: |
+        1. ...
+        2. ...
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: mods
+    attributes:
+      label: Other combat/HUD mods installed
+      description: List any other combat, animation, or HUD mods installed (e.g., Better Combat, Epic Fight, AppleSkin, Jade, etc.).
+      placeholder: "e.g., Better Combat 1.8.6, ..."
+    validations:
+      required: false
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs (latest.log / crash-report.txt)
+      description: Drag and drop your `latest.log` and/or `crash-report.txt` files directly into this box, or paste a link (mclo.gs / pastebin).
+      placeholder: "Drag & drop latest.log or crash-report.txt here..."
+    validations:
+      required: false
